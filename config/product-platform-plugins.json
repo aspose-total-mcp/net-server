@@ -1,7 +1,8 @@
 {
   "plugins": [
     "../plugins/words-net/plugin.json",
-    "../plugins/tex-net/plugin.json"
+    "../plugins/tex-net/plugin.json",
+    "../plugins/cells-net/plugin.json"
   ],
   "compositions": [
     "total-net.json"

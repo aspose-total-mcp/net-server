@@ -3,7 +3,8 @@
   "language": "net",
   "members": [
     "aspose.words.net",
-    "aspose.tex.net"
+    "aspose.tex.net",
+    "aspose.cells.net"
   ],
   "owns_sources": false
 }
