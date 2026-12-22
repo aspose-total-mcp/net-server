@@ -7,3 +7,6 @@
 [submodule "plugins/tex-net"]
 	path = plugins/tex-net
 	url = https://github.com/aspose-tex-mcp/net-plugin.git
+[submodule "plugins/cells-net"]
+	path = plugins/cells-net
+	url = https://github.com/aspose-cells-mcp/net-plugin.git
